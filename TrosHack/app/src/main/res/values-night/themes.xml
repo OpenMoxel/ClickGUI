@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.TrosHack" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:fontFamily">@font/tros_regular</item>
+        <item name="fontFamily">@font/tros_regular</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>

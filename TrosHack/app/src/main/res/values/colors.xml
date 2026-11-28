@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="clickgui_background">#F4F4F4</color>
+    <color name="clickgui_panel">#202125</color>
+    <color name="clickgui_setting">#2B2D32</color>
+    <color name="clickgui_secondary">#B7B7B7</color>
+</resources>
