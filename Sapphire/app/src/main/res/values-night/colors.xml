@@ -1,0 +1,8 @@
+<resources>
+    <color name="clover_panel">#242424</color>
+    <color name="clover_text">#F2F2F2</color>
+    <color name="clover_muted">#8E8E8E</color>
+    <color name="clover_blue">#002FA7</color>
+    <color name="clover_violet">#4468D0</color>
+    <color name="clover_separator">#555555</color>
+</resources>
